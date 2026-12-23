@@ -14,7 +14,6 @@ I'm an MCA student, specializing in Cloud Computing and Full Stack Development. 
 ### 🛠️ Tech Stack
 
 **Languages:**
-
 HTML5 · CSS3 · JavaScript · SQL · Python
 
 **Frontend Development:**
