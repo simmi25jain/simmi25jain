@@ -14,23 +14,18 @@ I'm an MCA student, specializing in Cloud Computing and Full Stack Development. 
 ### 🛠️ Tech Stack
 
 **Languages:**
-
 HTML5 · CSS3 · JavaScript · SQL · Python
 
 **Frontend Development:**
-
 React.js · Bootstrap · Responsive Web Design · React Hooks · Context API
 
 **Backend & APIs:**
-
 Node.js · Express.js · REST APIs · API Integration
 
 **Databases:**
-
 MySQL · MongoDB
 
 **Tools & Platforms:**
-
 Git · GitHub · VS Code · Postman · WordPress
 
 ---
