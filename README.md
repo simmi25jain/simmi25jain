@@ -1,16 +1,94 @@
-## Hi there 👋
+Hi, I'm Simmi Jain 👋
 
-<!--
-**simmi25jain/simmi25jain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Full Stack Developer | MCA Student | Frontend Development
 
-Here are some ideas to get you started:
+I'm an MCA student, specializing in Cloud Computing and Full Stack Development. I enjoy building responsive web applications, working with modern web technologies, and continuously improving my development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Interested in Full Stack Development and Frontend Development
+- 🌱 Currently improving my skills in React.js, JavaScript and backend development
+- 🚀 Developed multiple projects using modern web technologies
+- 📍 India
+
+---
+
+🛠️ Tech Stack
+
+Languages:
+HTML5 · CSS3 · JavaScript · SQL · Python
+
+Frontend Development:
+React.js · Bootstrap · Responsive Web Design · React Hooks · Context API
+
+Backend & APIs:
+Node.js · Express.js · REST APIs · API Integration
+
+Databases:
+MySQL · MongoDB
+
+Tools & Platforms:
+Git · GitHub · VS Code · Postman · WordPress
+
+---
+
+🚀 Featured Projects
+
+1. E-Commerce Website
+A responsive e-commerce web application built using React.js and FakeStore API. It includes product listings, category filtering, search functionality, product details and shopping cart management.
+
+Tech: React.js, JavaScript, Bootstrap, HTML, CSS, FakeStore API, Context API, React Hooks
+
+🔗 [View Source Code](YOUR_ECOMMERCE_GITHUB_LINK)
+
+2. TMDB Movie Application
+
+A movie discovery application that uses the TMDB API to display movie information and provide users with an interactive movie-browsing experience.
+
+Tech: React.js, JavaScript, REST API, React Router
+
+🔗 [View Source Code](YOUR_TMDB_GITHUB_LINK)
+
+3. Pokémon Data Platform
+
+A web application that uses Pokémon API data to display Pokémon information through a user-friendly interface.
+
+Tech: HTML, CSS, JavaScript, REST API
+
+🔗 [View Source Code](YOUR_POKEMON_GITHUB_LINK)
+
+4. Student Management System
+
+A student management application designed to organize and manage student-related information.
+
+Tech: Web Development, HTML, CSS, JavaScript
+
+🔗 [View Source Code](YOUR_STUDENT_PROJECT_GITHUB_LINK)
+
+5. Bill Splitter
+
+An application designed to simplify expense sharing and calculate individual contributions among friends.
+
+Tech: Java, XML, Android Studio
+
+🔗 [View Source Code](YOUR_BILL_SPLITTER_GITHUB_LINK)
+
+---
+
+📚 Currently Improving
+
+- React.js and Full Stack Development
+- Backend Development and REST API Integration
+- Data Structures and Algorithms
+- Database Management and SQL
+- Cloud Computing
+
+---
+
+🤝 Connect With Me
+
+- 💻 GitHub: [Explore my repositories](https://github.com/simmi25jain)
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/simmi-jain-b37335273/)
+- 🧩 **LeetCode:** [View my profile](https://leetcode.com/u/simmi_jaiin/)
+
+---
+
+⭐ *Thanks for visiting my profile!
