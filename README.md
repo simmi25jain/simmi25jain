@@ -14,6 +14,7 @@ I'm an MCA student, specializing in Cloud Computing and Full Stack Development. 
 ### 🛠️ Tech Stack
 
 **Languages:**
+
 HTML5 · CSS3 · JavaScript · SQL · Python
 
 **Frontend Development:**
@@ -27,25 +28,6 @@ MySQL · MongoDB
 
 **Tools & Platforms:**
 Git · GitHub · VS Code · Postman · WordPress
-
----
-
-### 💼 Internship & Training Experience
-
-**1. InternPe — Web Developer Intern**
-
-July 2024 – August 2024
-
-- Worked on web development projects using HTML, CSS and JavaScript.
-- Practiced building responsive and interactive web interfaces.
-
-**2. Full Stack Learning (FSL)**
-
-January 2025 – August 2025
-
-- Learned frontend and backend development technologies.
-- Worked with HTML, CSS, JavaScript, React.js, Node.js and Bootstrap.
-- Improved practical web development and project-building skills.
 
 ---
 
