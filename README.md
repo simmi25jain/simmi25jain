@@ -1,6 +1,6 @@
-Hi, I'm Simmi Jain 👋
-
-Aspiring Full Stack Developer | MCA Student | Frontend Development
+*Hi, I'm Simmi Jain 👋*
+---
+*Full Stack Developer | MCA Student | Frontend Development*
 
 I'm an MCA student, specializing in Cloud Computing and Full Stack Development. I enjoy building responsive web applications, working with modern web technologies, and continuously improving my development skills.
 
